@@ -192,11 +192,12 @@ export default {
         `• Cloudinary Photo Upload: ${cloudinaryConfigured ? `YES ✅ (${cloudName} / ${uploadPreset})` : "NO ⚠️ (Set CLOUDINARY_CLOUD_NAME)"}\n` +
         `• Repost Channel: ${targetChannel}\n` +
         `• Website API: ${websiteUrl}/api/ads\n` +
-<<<<<<< HEAD
+
         `• Version: v8.2 Firestore Sync Fix\n` +
-=======
+
         `• Version: v8.3 Bilingual Vision + Structured Post\n` +
->>>>>>> 71740e8 (Update bot worker v8.3)
+
+       
         `\nDiagnostics:\n` +
         `• Test Firebase: ${url.origin}/?test=firebase\n` +
         `• Test AI: ${url.origin}/?test=ai&q=Toyota+Corolla+2020\n`,
@@ -924,11 +925,11 @@ async function processFinalAd(message, imageFileIds, messageIds, cleanText, env,
           category: { stringValue: category },
           subcategory: { stringValue: subcategory },
           condition: { stringValue: adCondition },
-<<<<<<< HEAD
+
           description: { stringValue: cleanText },
-=======
+
           description: { stringValue: cleanSpecValue(aiResult?.description) || cleanText },
->>>>>>> 71740e8 (Update bot worker v8.3)
+
           textHash: { stringValue: textHash },
           price: { stringValue: String(rawPrice || 0) },
           formattedPrice: { stringValue: formattedPrice },
