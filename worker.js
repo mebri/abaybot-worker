@@ -925,9 +925,7 @@ async function processFinalAd(message, imageFileIds, messageIds, cleanText, env,
           category: { stringValue: category },
           subcategory: { stringValue: subcategory },
           condition: { stringValue: adCondition },
-
-          description: { stringValue: cleanText },
-
+      
           description: { stringValue: cleanSpecValue(aiResult?.description) || cleanText },
 
           textHash: { stringValue: textHash },
